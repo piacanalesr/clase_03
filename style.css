@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap');
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: greenyellow;
+  color: #000;
+  font-family: Helvetica, Arial, sans-serif;
+}
+
+a {
+  color: #f00;
+  text-decoration: none;
+  transition: all ease 1s;
+}
+
+
+a:hover {
+  color: blue;
+  text-decoration: underline;
+  transition: all ease 1s;
+}
+
+a:hover:after {
+  content: " 🦖";
+}
+
+#bloque {
+  margin: 5rem;
+  padding: 2rem;
+  background: rgba(0, 0, 255,.1);
+  border-radius: 2rem;
+  box-shadow: 0 0 100px white;
+  size: calc(3rem + 5vw);
+
+}
+
+h1 {
+  font-size: calc(3rem + 5vw);
+}
+
+
+
+h1, span.xmas {
+  font-family: "Pixelify Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+
+span {
+  color: rgba(0, 46, 255, 1.0);
+}
+
+
+/* .2 es la transparencia es 20 %
+
+
+identidad es solo 1 dentro de una class, las class se pueden repetir las veces q sean necesario
+
+la coma es para decir como tanto esto como esto quiero que hagas esto
+
+si pongo solo h1 span es el span del h1
+
+span es como un grupito random distinto de lo demas
+
+padding es hacia adentro, el margin es hacia afuera 
+
+hola buenas así se hace un comentario
+
+canvas {
+  display: block;
+}
+
+*/
